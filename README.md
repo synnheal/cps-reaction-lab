@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# CPS Reaction Lab
 
-First, run the development server:
+**Test your reflexes, clicking speed, and aim precision — all in one app.**
+
+*Testez vos reflexes, votre vitesse de clic et votre precision — tout en une seule app.*
+
+[English](#english) | [Francais](#francais)
+
+</div>
+
+---
+
+## English
+
+### What is CPS Reaction Lab?
+
+CPS Reaction Lab is an interactive benchmarking suite for human reflexes. Measure your **reaction time**, **clicks per second (CPS)**, and **aim accuracy** through dedicated game modes, then track your progress over time with detailed statistics and charts.
+
+### Features
+
+- **Reaction Time Test** — Measure your visual reaction speed in milliseconds
+- **CPS Test** — Track your clicks per second over configurable durations
+- **Aim Trainer** — Test your mouse precision with target-hitting challenges
+- **Live Graphs** — Real-time performance visualization with Recharts
+- **Session History** — All results stored locally with IndexedDB (Dexie)
+- **Statistics Dashboard** — Track trends and personal bests over time
+- **Anti-Cheat Engine** — Detects autoclickers and invalid inputs
+- **Dark / Light Mode** — Theme toggle
+- **Bilingual UI** — Full English & French interface
+
+### Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript |
+| UI | Tailwind CSS 4 + shadcn/ui + Radix UI |
+| State | Zustand |
+| Charts | Recharts |
+| Database | Dexie (IndexedDB) |
+| i18n | next-intl |
+| Timing | High-resolution `performance.now()` engine |
+
+### Getting Started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Francais
 
-## Learn More
+### Qu'est-ce que CPS Reaction Lab ?
 
-To learn more about Next.js, take a look at the following resources:
+CPS Reaction Lab est une suite de benchmarks interactifs pour les reflexes humains. Mesurez votre **temps de reaction**, vos **clics par seconde (CPS)** et votre **precision de visee** a travers des modes de jeu dedies, puis suivez votre progression avec des statistiques detaillees et des graphiques.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Fonctionnalites
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Test de Temps de Reaction** — Mesurez votre vitesse de reaction visuelle en millisecondes
+- **Test CPS** — Comptez vos clics par seconde sur des durees configurables
+- **Entraineur de Visee** — Testez votre precision avec des defis de cibles
+- **Graphiques en Direct** — Visualisation des performances en temps reel
+- **Historique des Sessions** — Tous les resultats stockes localement avec IndexedDB
+- **Tableau de Bord Statistiques** — Suivez vos tendances et records personnels
+- **Moteur Anti-Triche** — Detecte les autoclickers et entrees invalides
+- **Mode Sombre / Clair** — Bascule de theme
+- **Interface Bilingue** — Anglais et francais complets
 
-## Deploy on Vercel
+### Demarrage Rapide
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm install
+npm run dev
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Ouvrez [http://localhost:3000](http://localhost:3000).
+
+---
+
+<div align="center">
+
+**Built with Next.js, TypeScript & Tailwind CSS**
+
+</div>
