@@ -1,0 +1,94 @@
+{
+  "common": {
+    "appName": "Reaction Lab",
+    "start": "Démarrer",
+    "reset": "Réinitialiser",
+    "back": "Retour",
+    "settings": "Paramètres",
+    "stats": "Stats",
+    "close": "Fermer",
+    "delete": "Supprimer",
+    "clearAll": "Tout effacer",
+    "confirm": "Confirmer",
+    "cancel": "Annuler"
+  },
+  "nav": {
+    "home": "Accueil",
+    "cps": "Test CPS",
+    "reaction": "Temps de réaction",
+    "aim": "Aim Trainer",
+    "stats": "Historique"
+  },
+  "home": {
+    "title": "Reaction Lab",
+    "subtitle": "Testez vos performances souris",
+    "cpsDesc": "À quelle vitesse cliquez-vous ? Mesurez vos clics par seconde.",
+    "reactionDesc": "Testez vos réflexes. Cliquez le plus vite possible quand le signal apparaît.",
+    "aimDesc": "Touchez les cibles le plus vite et précisément possible."
+  },
+  "cps": {
+    "title": "Test CPS",
+    "clickHere": "Cliquez ici pour commencer !",
+    "clicking": "Continuez à cliquer !",
+    "duration": "Durée",
+    "totalClicks": "Clics totaux",
+    "cps": "CPS",
+    "peakCps": "CPS max",
+    "timeLeft": "Temps restant",
+    "result": "Votre résultat",
+    "tryAgain": "Réessayer"
+  },
+  "reaction": {
+    "title": "Temps de réaction",
+    "waitForGreen": "Attendez le vert...",
+    "clickNow": "Cliquez MAINTENANT !",
+    "tooSoon": "Trop tôt ! Cliquez pour réessayer.",
+    "clickToStart": "Cliquez pour commencer",
+    "trial": "Essai",
+    "mean": "Moyenne",
+    "median": "Médiane",
+    "best": "Meilleur",
+    "falseStart": "Faux départ",
+    "result": "Votre résultat",
+    "tryAgain": "Réessayer"
+  },
+  "aim": {
+    "title": "Aim Trainer",
+    "clickToStart": "Cliquez pour commencer",
+    "hits": "Touchés",
+    "misses": "Ratés",
+    "accuracy": "Précision",
+    "streak": "Série",
+    "timeLeft": "Temps restant",
+    "remaining": "Restantes",
+    "avgTth": "Temps moyen",
+    "hitsPerSec": "Touchés/sec",
+    "bestStreak": "Meilleure série",
+    "result": "Votre résultat",
+    "tryAgain": "Réessayer",
+    "mode": "Mode",
+    "timed": "Chronométré",
+    "targets": "Cibles",
+    "targetSize": "Taille cible"
+  },
+  "stats": {
+    "title": "Historique",
+    "noSessions": "Aucune session. Jouez pour voir vos stats !",
+    "date": "Date",
+    "mode": "Mode",
+    "score": "Score",
+    "suspicious": "Suspect"
+  },
+  "settings": {
+    "sound": "Effets sonores",
+    "language": "Langue",
+    "theme": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "antiCheat": {
+    "suspicious": "Pattern suspect",
+    "explanation": "Intervalles de clics anormalement réguliers détectés. Cela peut indiquer un autoclicker."
+  }
+}

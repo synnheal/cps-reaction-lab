@@ -1,0 +1,94 @@
+{
+  "common": {
+    "appName": "Reaction Lab",
+    "start": "Start",
+    "reset": "Reset",
+    "back": "Back",
+    "settings": "Settings",
+    "stats": "Stats",
+    "close": "Close",
+    "delete": "Delete",
+    "clearAll": "Clear All",
+    "confirm": "Confirm",
+    "cancel": "Cancel"
+  },
+  "nav": {
+    "home": "Home",
+    "cps": "CPS Test",
+    "reaction": "Reaction Time",
+    "aim": "Aim Trainer",
+    "stats": "History"
+  },
+  "home": {
+    "title": "Reaction Lab",
+    "subtitle": "Test your mouse performance",
+    "cpsDesc": "How fast can you click? Measure your clicks per second.",
+    "reactionDesc": "Test your reflexes. Click as fast as you can when the signal appears.",
+    "aimDesc": "Hit the targets as quickly and accurately as possible."
+  },
+  "cps": {
+    "title": "CPS Test",
+    "clickHere": "Click here to start!",
+    "clicking": "Keep clicking!",
+    "duration": "Duration",
+    "totalClicks": "Total Clicks",
+    "cps": "CPS",
+    "peakCps": "Peak CPS",
+    "timeLeft": "Time Left",
+    "result": "Your Result",
+    "tryAgain": "Try Again"
+  },
+  "reaction": {
+    "title": "Reaction Time",
+    "waitForGreen": "Wait for green...",
+    "clickNow": "Click NOW!",
+    "tooSoon": "Too soon! Click to retry.",
+    "clickToStart": "Click to start",
+    "trial": "Trial",
+    "mean": "Average",
+    "median": "Median",
+    "best": "Best",
+    "falseStart": "False Start",
+    "result": "Your Result",
+    "tryAgain": "Try Again"
+  },
+  "aim": {
+    "title": "Aim Trainer",
+    "clickToStart": "Click to start",
+    "hits": "Hits",
+    "misses": "Misses",
+    "accuracy": "Accuracy",
+    "streak": "Streak",
+    "timeLeft": "Time Left",
+    "remaining": "Remaining",
+    "avgTth": "Avg Time to Hit",
+    "hitsPerSec": "Hits/sec",
+    "bestStreak": "Best Streak",
+    "result": "Your Result",
+    "tryAgain": "Try Again",
+    "mode": "Mode",
+    "timed": "Timed",
+    "targets": "Targets",
+    "targetSize": "Target Size"
+  },
+  "stats": {
+    "title": "History",
+    "noSessions": "No sessions yet. Play a game to see your stats!",
+    "date": "Date",
+    "mode": "Mode",
+    "score": "Score",
+    "suspicious": "Suspicious"
+  },
+  "settings": {
+    "sound": "Sound Effects",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "antiCheat": {
+    "suspicious": "Suspicious Pattern",
+    "explanation": "Unusually regular click intervals detected. This may indicate an autoclicker."
+  }
+}

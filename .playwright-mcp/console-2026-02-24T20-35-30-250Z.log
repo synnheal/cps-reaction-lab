@@ -1,0 +1,2 @@
+[    1500ms] [ERROR] WebSocket connection to 'ws://localhost:3003/_next/webpack-hmr?id=R7bEvm0RwEgtN3Lc58PQW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[    6611ms] [ERROR] WebSocket connection to 'ws://localhost:3003/_next/webpack-hmr?id=R7bEvm0RwEgtN3Lc58PQW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
