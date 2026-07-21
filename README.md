@@ -1,25 +1,26 @@
 <div align="center">
 
-# CPS Reaction Lab
+# 🖱️ CPS Reaction Lab
 
-**Test your reflexes, clicking speed, and aim precision — all in one app.**
+### *Test your reflexes, clicking speed, and aim precision — all in one app.*
 
-*Testez vos reflexes, votre vitesse de clic et votre precision — tout en une seule app.*
+**English** · [🇫🇷 Français](README.fr.md)
 
-[English](#english) | [Francais](#francais)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Client-side](https://img.shields.io/badge/100%25-client--side-FF3D00?style=flat-square)
 
 </div>
 
 ---
 
-## English
 
-### What is CPS Reaction Lab?
+## 📖 What is CPS Reaction Lab?
 
 CPS Reaction Lab is an interactive benchmarking suite for human reflexes. Measure your **reaction time**, **clicks per second (CPS)**, and **aim accuracy** through dedicated game modes, then track your progress over time with detailed statistics and charts.
 
-### Features
-
+## ✨ Features
 - **Reaction Time Test** — Measure your visual reaction speed in milliseconds
 - **CPS Test** — Track your clicks per second over configurable durations
 - **Aim Trainer** — Test your mouse precision with target-hitting challenges
@@ -30,8 +31,7 @@ CPS Reaction Lab is an interactive benchmarking suite for human reflexes. Measur
 - **Dark / Light Mode** — Theme toggle
 - **Bilingual UI** — Full English & French interface
 
-### Tech Stack
-
+## 🧰 Tech stack
 | Layer | Technology |
 |-------|-----------|
 | Framework | Next.js 16 (App Router) |
@@ -43,8 +43,7 @@ CPS Reaction Lab is an interactive benchmarking suite for human reflexes. Measur
 | i18n | next-intl |
 | Timing | High-resolution `performance.now()` engine |
 
-### Getting Started
-
+## 🚀 Getting started
 ```bash
 npm install
 npm run dev
@@ -52,39 +51,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
----
-
-## Francais
-
-### Qu'est-ce que CPS Reaction Lab ?
-
-CPS Reaction Lab est une suite de benchmarks interactifs pour les reflexes humains. Mesurez votre **temps de reaction**, vos **clics par seconde (CPS)** et votre **precision de visee** a travers des modes de jeu dedies, puis suivez votre progression avec des statistiques detaillees et des graphiques.
-
-### Fonctionnalites
-
-- **Test de Temps de Reaction** — Mesurez votre vitesse de reaction visuelle en millisecondes
-- **Test CPS** — Comptez vos clics par seconde sur des durees configurables
-- **Entraineur de Visee** — Testez votre precision avec des defis de cibles
-- **Graphiques en Direct** — Visualisation des performances en temps reel
-- **Historique des Sessions** — Tous les resultats stockes localement avec IndexedDB
-- **Tableau de Bord Statistiques** — Suivez vos tendances et records personnels
-- **Moteur Anti-Triche** — Detecte les autoclickers et entrees invalides
-- **Mode Sombre / Clair** — Bascule de theme
-- **Interface Bilingue** — Anglais et francais complets
-
-### Demarrage Rapide
-
-```bash
-npm install
-npm run dev
-```
-
-Ouvrez [http://localhost:3000](http://localhost:3000).
 
 ---
 
 <div align="center">
+<sub>
 
-**Built with Next.js, TypeScript & Tailwind CSS**
+Built with care by <b><a href="https://nathanfernandes.fr">Nathan Fernandes</a></b> — Founder of SYNN-IA · Dijon, France
 
+🌐 <a href="https://nathanfernandes.fr">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/nathan-fernandes-a5793b377/">LinkedIn</a> · 🐙 <a href="https://github.com/SynnIA">GitHub</a>
+
+</sub>
 </div>
